@@ -1,0 +1,1586 @@
+[
+ {
+  "playlist_nr": 1,
+  "titel": "مقدّمات",
+  "video_id": "GeHAYoFwHM8",
+  "dauer_s": 2603,
+  "datei": "vortraege/001-vortrag.md",
+  "rohdaten": "rohdaten/001-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 2,
+  "titel": "تعريف الطهارة والوضوء",
+  "video_id": "JSTu0rpqAP8",
+  "dauer_s": 1757,
+  "datei": "vortraege/002-vortrag.md",
+  "rohdaten": "rohdaten/002-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 3,
+  "titel": "فروض الوضوء",
+  "video_id": "nnFgfDIqbDQ",
+  "dauer_s": 2066,
+  "datei": "vortraege/003-vortrag.md",
+  "rohdaten": "rohdaten/003-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 4,
+  "titel": "سنن الطهارة",
+  "video_id": "OiizAV6ycX8",
+  "dauer_s": 1873,
+  "datei": "vortraege/004-vortrag.md",
+  "rohdaten": "rohdaten/004-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 5,
+  "titel": "مستحبَّات الوضوء",
+  "video_id": "5luGqBq79IQ",
+  "dauer_s": 2676,
+  "datei": "vortraege/005-vortrag.md",
+  "rohdaten": "rohdaten/005-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 6,
+  "titel": "نواقض الوضوء",
+  "video_id": "6KP10EHgy58",
+  "dauer_s": 3052,
+  "datei": "vortraege/006-vortrag.md",
+  "rohdaten": "rohdaten/006-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 7,
+  "titel": "تتمّة نواقض الوضوء",
+  "video_id": "qHzfF9ab2xE",
+  "dauer_s": 3323,
+  "datei": "vortraege/007-vortrag.md",
+  "rohdaten": "rohdaten/007-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 8,
+  "titel": "فروض الغُسل",
+  "video_id": "GbW5egBlEVw",
+  "dauer_s": 3355,
+  "datei": "vortraege/008-vortrag.md",
+  "rohdaten": "rohdaten/008-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 9,
+  "titel": "ماء الطهارة",
+  "video_id": "jgj-8uKzSJk",
+  "dauer_s": 2539,
+  "datei": "vortraege/009-vortrag.md",
+  "rohdaten": "rohdaten/009-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 10,
+  "titel": "الماء المخلوط بطاهر",
+  "video_id": "L3P9bOTu8v0",
+  "dauer_s": 3315,
+  "datei": "vortraege/010-vortrag.md",
+  "rohdaten": "rohdaten/010-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 11,
+  "titel": "ماء الحياض والغدير",
+  "video_id": "YPXZIgKI3nU",
+  "dauer_s": 2345,
+  "datei": "vortraege/011-vortrag.md",
+  "rohdaten": "rohdaten/011-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 12,
+  "titel": "ما ينجِّس ماء الحياض والغدير",
+  "video_id": "WDxP-XfAL0M",
+  "dauer_s": 2369,
+  "datei": "vortraege/012-vortrag.md",
+  "rohdaten": "rohdaten/012-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 13,
+  "titel": "الماء المستعمَل",
+  "video_id": "fVsgvuntd0M",
+  "dauer_s": 2620,
+  "datei": "vortraege/013-vortrag.md",
+  "rohdaten": "rohdaten/013-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 14,
+  "titel": "طهارة الجلد المدبوغ",
+  "video_id": "-q0s8sGLiJY",
+  "dauer_s": 1757,
+  "datei": "vortraege/014-vortrag.md",
+  "rohdaten": "rohdaten/014-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 15,
+  "titel": "ماء البئر",
+  "video_id": "woNlU1npql8",
+  "dauer_s": 2788,
+  "datei": "vortraege/015-vortrag.md",
+  "rohdaten": "rohdaten/015-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 16,
+  "titel": "موت حيوان في البئر",
+  "video_id": "FUfLDtNHSXQ",
+  "dauer_s": 2607,
+  "datei": "vortraege/016-vortrag.md",
+  "rohdaten": "rohdaten/016-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 17,
+  "titel": "الأسآر",
+  "video_id": "MCL2O_22jmI",
+  "dauer_s": 3326,
+  "datei": "vortraege/017-vortrag.md",
+  "rohdaten": "rohdaten/017-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 18,
+  "titel": "سؤر الفأرة والدجاجة",
+  "video_id": "IJVvFaAO9yM",
+  "dauer_s": 1586,
+  "datei": "vortraege/018-vortrag.md",
+  "rohdaten": "rohdaten/018-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 19,
+  "titel": "الطهارة بنَبيذ التمر",
+  "video_id": "tNgDrD4VICk",
+  "dauer_s": 1940,
+  "datei": "vortraege/019-vortrag.md",
+  "rohdaten": "rohdaten/019-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 20,
+  "titel": "التيمّم",
+  "video_id": "i2xctyTjaDE",
+  "dauer_s": 1929,
+  "datei": "vortraege/020-vortrag.md",
+  "rohdaten": "rohdaten/020-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 21,
+  "titel": "كيفية التيمّم",
+  "video_id": "6gQKl0uck8Y",
+  "dauer_s": 2750,
+  "datei": "vortraege/021-vortrag.md",
+  "rohdaten": "rohdaten/021-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 22,
+  "titel": "النية في التيمّم",
+  "video_id": "w8n_FLvgAGA",
+  "dauer_s": 2499,
+  "datei": "vortraege/022-vortrag.md",
+  "rohdaten": "rohdaten/022-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 23,
+  "titel": "نواقض التيمّم",
+  "video_id": "hIK5wtGYkig",
+  "dauer_s": 4426,
+  "datei": "vortraege/023-vortrag.md",
+  "rohdaten": "rohdaten/023-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 24,
+  "titel": "المسح على الخفَّين",
+  "video_id": "BD1CBf1ega4",
+  "dauer_s": 3994,
+  "datei": "vortraege/024-vortrag.md",
+  "rohdaten": "rohdaten/024-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 25,
+  "titel": "الخَرق في الخُفّ",
+  "video_id": "JdzdwKG5GN8",
+  "dauer_s": 3244,
+  "datei": "vortraege/025-vortrag.md",
+  "rohdaten": "rohdaten/025-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 26,
+  "titel": "مدَّة المسح للمقيم والمسافر",
+  "video_id": "NQXdjGypV7g",
+  "dauer_s": 3945,
+  "datei": "vortraege/026-vortrag.md",
+  "rohdaten": "rohdaten/026-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 27,
+  "titel": "باب الحيض والنفاس والاستحاضة",
+  "video_id": "CNOtf2ra2a8",
+  "dauer_s": 3567,
+  "datei": "vortraege/027-vortrag.md",
+  "rohdaten": "rohdaten/027-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 28,
+  "titel": "ما يُنهى عنه الحائض ونحوه",
+  "video_id": "E4baLgPRxiU",
+  "dauer_s": 3711,
+  "datei": "vortraege/028-vortrag.md",
+  "rohdaten": "rohdaten/028-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 29,
+  "titel": "الطُهْر المتخلّل بين الدَّمَين",
+  "video_id": "c63UOzvhPpg",
+  "dauer_s": 4867,
+  "datei": "vortraege/029-vortrag.md",
+  "rohdaten": "rohdaten/029-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 30,
+  "titel": "أقلّ الحيض وأكثره",
+  "video_id": "jjhK1uo94YA",
+  "dauer_s": 3439,
+  "datei": "vortraege/030-vortrag.md",
+  "rohdaten": "rohdaten/030-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 31,
+  "titel": "أحكام طهارة مَن به عُذر",
+  "video_id": "opT3UmMD3uQ",
+  "dauer_s": 3815,
+  "datei": "vortraege/031-vortrag.md",
+  "rohdaten": "rohdaten/031-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 32,
+  "titel": "باب الأنجاس وتطهيرها",
+  "video_id": "iatv13XLxOk",
+  "dauer_s": 3899,
+  "datei": "vortraege/032-vortrag.md",
+  "rohdaten": "rohdaten/032-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 33,
+  "titel": "القدْر المعفوّ عنه من النجاسة",
+  "video_id": "b25nAOmFr_g",
+  "dauer_s": 4299,
+  "datei": "vortraege/033-vortrag.md",
+  "rohdaten": "rohdaten/033-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 34,
+  "titel": "تطهير النجاسة المرئية وغير المرئية",
+  "video_id": "yAtDj8Hon5s",
+  "dauer_s": 3825,
+  "datei": "vortraege/034-vortrag.md",
+  "rohdaten": "rohdaten/034-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 35,
+  "titel": "كتاب الصلاة، باب المواقيت",
+  "video_id": "j1GEzjFT1so",
+  "dauer_s": 4256,
+  "datei": "vortraege/035-vortrag.md",
+  "rohdaten": "rohdaten/035-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 36,
+  "titel": "الأوقات ومايستحب ومايكره فيها من الصلاة",
+  "video_id": "yaGW051ACaM",
+  "dauer_s": 3223,
+  "datei": "vortraege/036-vortrag.md",
+  "rohdaten": "rohdaten/036-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 37,
+  "titel": "ِ7- الأوقات التي يكره فيها الصلاة",
+  "video_id": "vh0o45dpDyU",
+  "dauer_s": 3769,
+  "datei": "vortraege/037-7.md",
+  "rohdaten": "rohdaten/037-7.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 38,
+  "titel": "ِ8- باب الأذان",
+  "video_id": "YPbgwpfaYLo",
+  "dauer_s": 2960,
+  "datei": "vortraege/038-8.md",
+  "rohdaten": "rohdaten/038-8.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 39,
+  "titel": "باب الأذان",
+  "video_id": "61sz1aWS7A8",
+  "dauer_s": 2981,
+  "datei": "vortraege/039-vortrag.md",
+  "rohdaten": "rohdaten/039-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 40,
+  "titel": "باب شروط الصلاة التي تتقدمها",
+  "video_id": "xXUm3yCbW_c",
+  "dauer_s": 4072,
+  "datei": "vortraege/040-vortrag.md",
+  "rohdaten": "rohdaten/040-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 41,
+  "titel": "الشروط التي تتقدم الصلاة",
+  "video_id": "QfBc6_gr4OA",
+  "dauer_s": 4098,
+  "datei": "vortraege/041-vortrag.md",
+  "rohdaten": "rohdaten/041-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 42,
+  "titel": "",
+  "video_id": "13x-0EhHvao",
+  "dauer_s": 4219,
+  "datei": "vortraege/042-vortrag.md",
+  "rohdaten": "rohdaten/042-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 43,
+  "titel": "صفة الصلاة - ( 1 )",
+  "video_id": "i4Gze1Yxt5c",
+  "dauer_s": 4144,
+  "datei": "vortraege/043-1.md",
+  "rohdaten": "rohdaten/043-1.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 44,
+  "titel": "صفة الصلاة - ( 2 )",
+  "video_id": "SEr5cLrH8Ew",
+  "dauer_s": 3193,
+  "datei": "vortraege/044-2.md",
+  "rohdaten": "rohdaten/044-2.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 45,
+  "titel": "صفة الصلاة - ( 3 )",
+  "video_id": "Or3ic1sPGuQ",
+  "dauer_s": 3333,
+  "datei": "vortraege/045-3.md",
+  "rohdaten": "rohdaten/045-3.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 46,
+  "titel": "صفة الصلاة - ( 4 )",
+  "video_id": "7tCviOtYJMI",
+  "dauer_s": 3347,
+  "datei": "vortraege/046-4.md",
+  "rohdaten": "rohdaten/046-4.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 47,
+  "titel": "البهم",
+  "video_id": "zConUIT4Vws",
+  "dauer_s": 2092,
+  "datei": "vortraege/047-vortrag.md",
+  "rohdaten": "rohdaten/047-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 48,
+  "titel": "صفة الصلاة - ( 5 )",
+  "video_id": "eYEjHyz-1nM",
+  "dauer_s": 2330,
+  "datei": "vortraege/048-5.md",
+  "rohdaten": "rohdaten/048-5.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 49,
+  "titel": "صفة الصلاة - ( 6 )",
+  "video_id": "o8nh-9eEfQI",
+  "dauer_s": 3619,
+  "datei": "vortraege/049-6.md",
+  "rohdaten": "rohdaten/049-6.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 50,
+  "titel": "صفة الصلاة - ( 7 )",
+  "video_id": "T5zb4cu62Zo",
+  "dauer_s": 3462,
+  "datei": "vortraege/050-7.md",
+  "rohdaten": "rohdaten/050-7.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 51,
+  "titel": "بيان أحكام القرآءة",
+  "video_id": "1IEXVPHIcXw",
+  "dauer_s": 3545,
+  "datei": "vortraege/051-vortrag.md",
+  "rohdaten": "rohdaten/051-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 52,
+  "titel": "باب الإمامة",
+  "video_id": "yWfL0-6OgHU",
+  "dauer_s": 3293,
+  "datei": "vortraege/052-vortrag.md",
+  "rohdaten": "rohdaten/052-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 53,
+  "titel": "لا تؤم المرأة",
+  "video_id": "jX-sXJmN-mo",
+  "dauer_s": 2820,
+  "datei": "vortraege/053-vortrag.md",
+  "rohdaten": "rohdaten/053-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 54,
+  "titel": "باب الصلاة",
+  "video_id": "p3ofJvS7DGs",
+  "dauer_s": 3557,
+  "datei": "vortraege/054-vortrag.md",
+  "rohdaten": "rohdaten/054-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 55,
+  "titel": "باب الحدث في الصلاة - ( 1 )",
+  "video_id": "G2qiB4vhMi4",
+  "dauer_s": 3390,
+  "datei": "vortraege/055-1.md",
+  "rohdaten": "rohdaten/055-1.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 56,
+  "titel": "باب الحدث في الصلاة - ( 2 )",
+  "video_id": "lRH73OkUIiM",
+  "dauer_s": 2959,
+  "datei": "vortraege/056-2.md",
+  "rohdaten": "rohdaten/056-2.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 57,
+  "titel": "باب الحدث في الصلاة - ( 3 )",
+  "video_id": "8Mqy39HE6fc",
+  "dauer_s": 2817,
+  "datei": "vortraege/057-3.md",
+  "rohdaten": "rohdaten/057-3.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 58,
+  "titel": "باب ما يفسد الصلاة وما يكره فيها - (1)",
+  "video_id": "dXGn1ohZJfQ",
+  "dauer_s": 3134,
+  "datei": "vortraege/058-1.md",
+  "rohdaten": "rohdaten/058-1.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 59,
+  "titel": "باب ما يفسد الصلاة وما يكره فيها - (2)",
+  "video_id": "rI74qSWGGGk",
+  "dauer_s": 3266,
+  "datei": "vortraege/059-2.md",
+  "rohdaten": "rohdaten/059-2.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 60,
+  "titel": "باب ما يفسد الصلاة وما يكره فيها - (3)",
+  "video_id": "dNB2cM5qR7w",
+  "dauer_s": 3303,
+  "datei": "vortraege/060-3.md",
+  "rohdaten": "rohdaten/060-3.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 61,
+  "titel": "باب الصلاة",
+  "video_id": "rcf6kk2M7p8",
+  "dauer_s": 3469,
+  "datei": "vortraege/061-vortrag.md",
+  "rohdaten": "rohdaten/061-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 62,
+  "titel": "باب صلاة الوتر",
+  "video_id": "d-pYbLgONl4",
+  "dauer_s": 2903,
+  "datei": "vortraege/062-vortrag.md",
+  "rohdaten": "rohdaten/062-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 63,
+  "titel": "باب النوافل",
+  "video_id": "tDKSf2Dobds",
+  "dauer_s": 3619,
+  "datei": "vortraege/063-vortrag.md",
+  "rohdaten": "rohdaten/063-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 64,
+  "titel": "بيان أحكام القرآءة في النفل والوتر",
+  "video_id": "Pjur4jzfGJo",
+  "dauer_s": 4201,
+  "datei": "vortraege/064-vortrag.md",
+  "rohdaten": "rohdaten/064-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 65,
+  "titel": "صلاة النافلة قاعدا",
+  "video_id": "K6qcAy4H6vI",
+  "dauer_s": 3004,
+  "datei": "vortraege/065-vortrag.md",
+  "rohdaten": "rohdaten/065-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 66,
+  "titel": "باب إدراك الفريضة",
+  "video_id": "Cz8Fqc8jrFw",
+  "dauer_s": 2531,
+  "datei": "vortraege/066-vortrag.md",
+  "rohdaten": "rohdaten/066-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 67,
+  "titel": "باب إدراك الفريضة",
+  "video_id": "R_rG3rYmCxM",
+  "dauer_s": 3694,
+  "datei": "vortraege/067-vortrag.md",
+  "rohdaten": "rohdaten/067-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 68,
+  "titel": "باب قضاء الفوائد",
+  "video_id": "i7YyN30zH-8",
+  "dauer_s": 3518,
+  "datei": "vortraege/068-vortrag.md",
+  "rohdaten": "rohdaten/068-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 69,
+  "titel": "باب سجود السهو - ( 1 )",
+  "video_id": "XmmARvwoIWo",
+  "dauer_s": 2868,
+  "datei": "vortraege/069-1.md",
+  "rohdaten": "rohdaten/069-1.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 70,
+  "titel": "باب سجود السهو - ( 2 )",
+  "video_id": "C82ZxSxwWrY",
+  "dauer_s": 3981,
+  "datei": "vortraege/070-2.md",
+  "rohdaten": "rohdaten/070-2.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 71,
+  "titel": "باب صلاة المريض",
+  "video_id": "F7Jb3EM2Q5o",
+  "dauer_s": 3780,
+  "datei": "vortraege/071-vortrag.md",
+  "rohdaten": "rohdaten/071-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 72,
+  "titel": "باب سجود التلاوة",
+  "video_id": "cKM4BlAVaRI",
+  "dauer_s": 3520,
+  "datei": "vortraege/072-vortrag.md",
+  "rohdaten": "rohdaten/072-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 73,
+  "titel": "باب صلاة المسافر",
+  "video_id": "6iJbQtIIheM",
+  "dauer_s": 3981,
+  "datei": "vortraege/073-vortrag.md",
+  "rohdaten": "rohdaten/073-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 74,
+  "titel": "باب صلاة الجمعة - ( 1 )",
+  "video_id": "T9BXAZFufWk",
+  "dauer_s": 3264,
+  "datei": "vortraege/074-1.md",
+  "rohdaten": "rohdaten/074-1.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 75,
+  "titel": "باب صلاة الجمعة - ( 2 )",
+  "video_id": "NV62KjAAvRQ",
+  "dauer_s": 3533,
+  "datei": "vortraege/075-2.md",
+  "rohdaten": "rohdaten/075-2.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 76,
+  "titel": "باب صلاة العيدين",
+  "video_id": "mEXTWdtFFr0",
+  "dauer_s": 4217,
+  "datei": "vortraege/076-vortrag.md",
+  "rohdaten": "rohdaten/076-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 77,
+  "titel": "باب صلاة الكسوف",
+  "video_id": "dojmLUxQWwU",
+  "dauer_s": 3203,
+  "datei": "vortraege/077-vortrag.md",
+  "rohdaten": "rohdaten/077-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 78,
+  "titel": "باب صلاة الخوف",
+  "video_id": "zqdkfyZibLI",
+  "dauer_s": 4019,
+  "datei": "vortraege/078-vortrag.md",
+  "rohdaten": "rohdaten/078-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 79,
+  "titel": "باب الصلاة على الجنازة",
+  "video_id": "tuUmuLl_BIc",
+  "dauer_s": 4634,
+  "datei": "vortraege/079-vortrag.md",
+  "rohdaten": "rohdaten/079-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 80,
+  "titel": "باب الشهيد",
+  "video_id": "ElAPLmK6vwI",
+  "dauer_s": 3388,
+  "datei": "vortraege/080-vortrag.md",
+  "rohdaten": "rohdaten/080-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 81,
+  "titel": "كتاب الزكاة - ( 1 )",
+  "video_id": "xRju0attKnA",
+  "dauer_s": 4119,
+  "datei": "vortraege/081-1.md",
+  "rohdaten": "rohdaten/081-1.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 82,
+  "titel": "كتاب الزكاة - ( 2 )",
+  "video_id": "eKO-eRjpHSM",
+  "dauer_s": 3813,
+  "datei": "vortraege/082-2.md",
+  "rohdaten": "rohdaten/082-2.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 83,
+  "titel": "زكاة الزروع والثمار",
+  "video_id": "fFPks0o1Vs0",
+  "dauer_s": 3486,
+  "datei": "vortraege/083-vortrag.md",
+  "rohdaten": "rohdaten/083-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 84,
+  "titel": "صدقة الفطر",
+  "video_id": "EDV_frAizAE",
+  "dauer_s": 2991,
+  "datei": "vortraege/084-vortrag.md",
+  "rohdaten": "rohdaten/084-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 85,
+  "titel": "ما يُفطِر وما لا يُفطِر",
+  "video_id": "XpW1e2RN2yI",
+  "dauer_s": 3670,
+  "datei": "vortraege/085-vortrag.md",
+  "rohdaten": "rohdaten/085-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 86,
+  "titel": "الاعتكاف والحجّ",
+  "video_id": "gc7gwQWrcLE",
+  "dauer_s": 4256,
+  "datei": "vortraege/086-vortrag.md",
+  "rohdaten": "rohdaten/086-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 87,
+  "titel": "أعمال الحجّ",
+  "video_id": "IsE8Q2mVChY",
+  "dauer_s": 1139,
+  "datei": "vortraege/087-vortrag.md",
+  "rohdaten": "rohdaten/087-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 88,
+  "titel": "تمام الحجّ",
+  "video_id": "TCyiXEywWO4",
+  "dauer_s": 2611,
+  "datei": "vortraege/088-vortrag.md",
+  "rohdaten": "rohdaten/088-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 89,
+  "titel": "مسائل في الحجّ",
+  "video_id": "PaK2bas8f2k",
+  "dauer_s": 2625,
+  "datei": "vortraege/089-vortrag.md",
+  "rohdaten": "rohdaten/089-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 90,
+  "titel": "حجّ التمتُّع",
+  "video_id": "6Ewhk947S7Q",
+  "dauer_s": 3196,
+  "datei": "vortraege/090-vortrag.md",
+  "rohdaten": "rohdaten/090-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 91,
+  "titel": "باب زكاة الزروع والثمار",
+  "video_id": "QmevTysze80",
+  "dauer_s": 3745,
+  "datei": "vortraege/091-vortrag.md",
+  "rohdaten": "rohdaten/091-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 92,
+  "titel": "ارتكاب شيء من محظورات الحجّ",
+  "video_id": "uRS20sD0cgk",
+  "dauer_s": 2755,
+  "datei": "vortraege/092-vortrag.md",
+  "rohdaten": "rohdaten/092-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 93,
+  "titel": "حيوان ونبات الحرم",
+  "video_id": "pSvbiMyz-UE",
+  "dauer_s": 3198,
+  "datei": "vortraege/093-vortrag.md",
+  "rohdaten": "rohdaten/093-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 94,
+  "titel": "أحكام خاصّة بالإحرام",
+  "video_id": "OZHuKveWzts",
+  "dauer_s": 3649,
+  "datei": "vortraege/094-vortrag.md",
+  "rohdaten": "rohdaten/094-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 95,
+  "titel": "الحجُّ عن الغير",
+  "video_id": "wf-hpnI7HnM",
+  "dauer_s": 3716,
+  "datei": "vortraege/095-vortrag.md",
+  "rohdaten": "rohdaten/095-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 96,
+  "titel": "النكاح",
+  "video_id": "L0TzvADGe90",
+  "dauer_s": 3366,
+  "datei": "vortraege/096-vortrag.md",
+  "rohdaten": "rohdaten/096-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 97,
+  "titel": "الولاية",
+  "video_id": "0yGzSzj0a8Q",
+  "dauer_s": 3495,
+  "datei": "vortraege/097-vortrag.md",
+  "rohdaten": "rohdaten/097-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 98,
+  "titel": "الوكالة بالنكاح",
+  "video_id": "vvdtVzaLcm0",
+  "dauer_s": 3493,
+  "datei": "vortraege/098-vortrag.md",
+  "rohdaten": "rohdaten/098-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 99,
+  "titel": "استحقاق المهر",
+  "video_id": "zPpNmqwmtnI",
+  "dauer_s": 3162,
+  "datei": "vortraege/099-vortrag.md",
+  "rohdaten": "rohdaten/099-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 100,
+  "titel": "مهور أهل الكتاب",
+  "video_id": "WI9U6eXkqdk",
+  "dauer_s": 3132,
+  "datei": "vortraege/100-vortrag.md",
+  "rohdaten": "rohdaten/100-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 101,
+  "titel": "نكاح أهل الشرك",
+  "video_id": "jZk17a7gOmk",
+  "dauer_s": 2780,
+  "datei": "vortraege/101-vortrag.md",
+  "rohdaten": "rohdaten/101-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 102,
+  "titel": "المحرمّات بالرضاع",
+  "video_id": "J61dwxqpDQ0",
+  "dauer_s": 3343,
+  "datei": "vortraege/102-vortrag.md",
+  "rohdaten": "rohdaten/102-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 103,
+  "titel": "كتاب الحج - ( 1 )",
+  "video_id": "3tjdAx19OT4",
+  "dauer_s": 2884,
+  "datei": "vortraege/103-1.md",
+  "rohdaten": "rohdaten/103-1.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 104,
+  "titel": "كتاب الحج - ( 2 )",
+  "video_id": "ieZrqu5Levc",
+  "dauer_s": 3544,
+  "datei": "vortraege/104-2.md",
+  "rohdaten": "rohdaten/104-2.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 105,
+  "titel": "كتاب الحج - ( 3 )",
+  "video_id": "79kjLlYCZCg",
+  "dauer_s": 3617,
+  "datei": "vortraege/105-3.md",
+  "rohdaten": "rohdaten/105-3.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 106,
+  "titel": "كتاب الحج - ( 4 )",
+  "video_id": "do5U9946Ado",
+  "dauer_s": 3956,
+  "datei": "vortraege/106-4.md",
+  "rohdaten": "rohdaten/106-4.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 107,
+  "titel": "كتاب الحج - ( 5 )",
+  "video_id": "ZPJiAlU5U9U",
+  "dauer_s": 3307,
+  "datei": "vortraege/107-5.md",
+  "rohdaten": "rohdaten/107-5.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 108,
+  "titel": "كتاب الحج - ( 6 )",
+  "video_id": "oVHIYnjRA7I",
+  "dauer_s": 3253,
+  "datei": "vortraege/108-6.md",
+  "rohdaten": "rohdaten/108-6.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 109,
+  "titel": "كتاب الحج - ( 7 )",
+  "video_id": "wOSe5z0UJe8",
+  "dauer_s": 3180,
+  "datei": "vortraege/109-7.md",
+  "rohdaten": "rohdaten/109-7.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 110,
+  "titel": "كتاب الحج - ( 8 )",
+  "video_id": "0W06rYgWuak",
+  "dauer_s": 4210,
+  "datei": "vortraege/110-8.md",
+  "rohdaten": "rohdaten/110-8.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 111,
+  "titel": "كتاب الحج - ( 9 )",
+  "video_id": "4C997bkRv0k",
+  "dauer_s": 3459,
+  "datei": "vortraege/111-9.md",
+  "rohdaten": "rohdaten/111-9.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 112,
+  "titel": "كتاب الحج - ( 10 )",
+  "video_id": "T6pwiaiIhEw",
+  "dauer_s": 3107,
+  "datei": "vortraege/112-10.md",
+  "rohdaten": "rohdaten/112-10.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 113,
+  "titel": "كتاب الحج - ( 11 )",
+  "video_id": "Vgf8t1h3O2A",
+  "dauer_s": 3612,
+  "datei": "vortraege/113-11.md",
+  "rohdaten": "rohdaten/113-11.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 114,
+  "titel": "كتاب الحج - ( 12 )",
+  "video_id": "d7Eje2_iZtw",
+  "dauer_s": 2046,
+  "datei": "vortraege/114-12.md",
+  "rohdaten": "rohdaten/114-12.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 115,
+  "titel": "كتاب الحج - ( 13 )",
+  "video_id": "NBFLiN26fjM",
+  "dauer_s": 3280,
+  "datei": "vortraege/115-13.md",
+  "rohdaten": "rohdaten/115-13.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 116,
+  "titel": "كتاب الحج - ( 14 )",
+  "video_id": "VfxBRLgHMQM",
+  "dauer_s": 3450,
+  "datei": "vortraege/116-14.md",
+  "rohdaten": "rohdaten/116-14.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 117,
+  "titel": "كتاب الحج - ( 15 )",
+  "video_id": "XgN3OASdiQw",
+  "dauer_s": 2787,
+  "datei": "vortraege/117-15.md",
+  "rohdaten": "rohdaten/117-15.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 118,
+  "titel": "كتاب الحج - ( 16 )",
+  "video_id": "SsdMybKmPPA",
+  "dauer_s": 3068,
+  "datei": "vortraege/118-16.md",
+  "rohdaten": "rohdaten/118-16.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 119,
+  "titel": "كتاب الحج - ( 17 )",
+  "video_id": "_AgJJrgyg-8",
+  "dauer_s": 3606,
+  "datei": "vortraege/119-17.md",
+  "rohdaten": "rohdaten/119-17.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 120,
+  "titel": "كتاب الحج - ( 18 )",
+  "video_id": "I3QjqTFS_eU",
+  "dauer_s": 3524,
+  "datei": "vortraege/120-18.md",
+  "rohdaten": "rohdaten/120-18.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 121,
+  "titel": "كتاب الحج - باب الفوات",
+  "video_id": "1bjh4SAJsK0",
+  "dauer_s": 3911,
+  "datei": "vortraege/121-vortrag.md",
+  "rohdaten": "rohdaten/121-vortrag.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 122,
+  "titel": "باب الحج عن الغير",
+  "video_id": "ofwo6bWBpV4",
+  "dauer_s": 4127,
+  "datei": "vortraege/122-vortrag.md",
+  "rohdaten": "rohdaten/122-vortrag.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 123,
+  "titel": "كتاب النكاح",
+  "video_id": "jU_o2B0HJMQ",
+  "dauer_s": 3263,
+  "datei": "vortraege/123-vortrag.md",
+  "rohdaten": "rohdaten/123-vortrag.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 124,
+  "titel": "كتاب النكاح",
+  "video_id": "_g000wAiydg",
+  "dauer_s": 3320,
+  "datei": "vortraege/124-vortrag.md",
+  "rohdaten": "rohdaten/124-vortrag.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 125,
+  "titel": "كتاب النكاح- 128",
+  "video_id": "2hplr0iZPX8",
+  "dauer_s": 2371,
+  "datei": "vortraege/125-128.md",
+  "rohdaten": "rohdaten/125-128.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 126,
+  "titel": "كتاب النكاح- 129",
+  "video_id": "fLgqLA6DCiI",
+  "dauer_s": 2755,
+  "datei": "vortraege/126-129.md",
+  "rohdaten": "rohdaten/126-129.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 127,
+  "titel": "كتاب النكاح- 130",
+  "video_id": "y0HP1XsOboc",
+  "dauer_s": 3541,
+  "datei": "vortraege/127-130.md",
+  "rohdaten": "rohdaten/127-130.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 128,
+  "titel": "كتاب النكاح- 131",
+  "video_id": "yZ6fDviO9u8",
+  "dauer_s": 2297,
+  "datei": "vortraege/128-131.md",
+  "rohdaten": "rohdaten/128-131.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 129,
+  "titel": "كتاب النكاح- 131",
+  "video_id": "v56ypnLmqHY",
+  "dauer_s": 312,
+  "datei": "vortraege/129-131.md",
+  "rohdaten": "rohdaten/129-131.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 130,
+  "titel": "كتاب النكاح- 132",
+  "video_id": "30Zkrv1J5Mw",
+  "dauer_s": 1027,
+  "datei": "vortraege/130-132.md",
+  "rohdaten": "rohdaten/130-132.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 131,
+  "titel": "كتاب النكاح- 132",
+  "video_id": "yS9r9m3LiUg",
+  "dauer_s": 110,
+  "datei": "vortraege/131-132.md",
+  "rohdaten": "rohdaten/131-132.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 132,
+  "titel": "كتاب النكاح- 132",
+  "video_id": "eqUd-dGgfyk",
+  "dauer_s": 295,
+  "datei": "vortraege/132-132.md",
+  "rohdaten": "rohdaten/132-132.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 133,
+  "titel": "كتاب النكاح- 133",
+  "video_id": "cNKh3UXNO5g",
+  "dauer_s": 3569,
+  "datei": "vortraege/133-133.md",
+  "rohdaten": "rohdaten/133-133.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 134,
+  "titel": "كتاب النكاح- 134",
+  "video_id": "RwGpcVrmZrQ",
+  "dauer_s": 2761,
+  "datei": "vortraege/134-134.md",
+  "rohdaten": "rohdaten/134-134.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 135,
+  "titel": "كتاب النكاح- 136",
+  "video_id": "lArjG0o9Be4",
+  "dauer_s": 2809,
+  "datei": "vortraege/135-136.md",
+  "rohdaten": "rohdaten/135-136.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 136,
+  "titel": "كتاب النكاح- 137",
+  "video_id": "iBy4OdKtxMA",
+  "dauer_s": 2884,
+  "datei": "vortraege/136-137.md",
+  "rohdaten": "rohdaten/136-137.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 137,
+  "titel": "كتاب النكاح- 138",
+  "video_id": "wts6wGVS1Nk",
+  "dauer_s": 1694,
+  "datei": "vortraege/137-138.md",
+  "rohdaten": "rohdaten/137-138.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 138,
+  "titel": "كتاب النكاح",
+  "video_id": "HhWEsdnNTCM",
+  "dauer_s": 3557,
+  "datei": "vortraege/138-vortrag.md",
+  "rohdaten": "rohdaten/138-vortrag.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 139,
+  "titel": "كتاب النكاح",
+  "video_id": "4E-Qw3QrV3I",
+  "dauer_s": 2721,
+  "datei": "vortraege/139-vortrag.md",
+  "rohdaten": "rohdaten/139-vortrag.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 140,
+  "titel": "كتاب النكاح- 141",
+  "video_id": "duWjzySgDjQ",
+  "dauer_s": 2802,
+  "datei": "vortraege/140-141.md",
+  "rohdaten": "rohdaten/140-141.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 141,
+  "titel": "كتاب النكاح- 142",
+  "video_id": "Vmr9UthKU0w",
+  "dauer_s": 2427,
+  "datei": "vortraege/141-142.md",
+  "rohdaten": "rohdaten/141-142.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 142,
+  "titel": "كتاب النكاح- 143",
+  "video_id": "apNxKXAZR2g",
+  "dauer_s": 2522,
+  "datei": "vortraege/142-143.md",
+  "rohdaten": "rohdaten/142-143.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 143,
+  "titel": "كتاب النكاح- 144",
+  "video_id": "Fd4zK5VmIhg",
+  "dauer_s": 2137,
+  "datei": "vortraege/143-144.md",
+  "rohdaten": "rohdaten/143-144.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 144,
+  "titel": "كتاب النكاح- 145",
+  "video_id": "_nFWLtD5t94",
+  "dauer_s": 2790,
+  "datei": "vortraege/144-145.md",
+  "rohdaten": "rohdaten/144-145.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 145,
+  "titel": "كتاب النكاح- 146",
+  "video_id": "5GHK4n0PJsA",
+  "dauer_s": 1668,
+  "datei": "vortraege/145-146.md",
+  "rohdaten": "rohdaten/145-146.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 146,
+  "titel": "كتاب النكاح- 147",
+  "video_id": "z9eAKYFXtHY",
+  "dauer_s": 1589,
+  "datei": "vortraege/146-147.md",
+  "rohdaten": "rohdaten/146-147.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 147,
+  "titel": "كتاب النكاح- 148",
+  "video_id": "MmiRrT9GeEw",
+  "dauer_s": 2781,
+  "datei": "vortraege/147-148.md",
+  "rohdaten": "rohdaten/147-148.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 148,
+  "titel": "كتاب النكاح- 149",
+  "video_id": "hk70RHOWRh8",
+  "dauer_s": 2302,
+  "datei": "vortraege/148-149.md",
+  "rohdaten": "rohdaten/148-149.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 149,
+  "titel": "كتاب النكاح- 150",
+  "video_id": "zfWumAMRKJA",
+  "dauer_s": 1747,
+  "datei": "vortraege/149-150.md",
+  "rohdaten": "rohdaten/149-150.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 150,
+  "titel": "كتاب النكاح- 151",
+  "video_id": "wIvnZ7OxeEA",
+  "dauer_s": 3279,
+  "datei": "vortraege/150-151.md",
+  "rohdaten": "rohdaten/150-151.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 151,
+  "titel": "كتاب النكاح- 152",
+  "video_id": "gCKP8X26im8",
+  "dauer_s": 1442,
+  "datei": "vortraege/151-152.md",
+  "rohdaten": "rohdaten/151-152.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 152,
+  "titel": "كتاب النكاح-153",
+  "video_id": "XvOJxewEdRw",
+  "dauer_s": 1912,
+  "datei": "vortraege/152-153.md",
+  "rohdaten": "rohdaten/152-153.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 153,
+  "titel": "كتاب النكاح-154",
+  "video_id": "1KA4vlaKY4g",
+  "dauer_s": 2788,
+  "datei": "vortraege/153-154.md",
+  "rohdaten": "rohdaten/153-154.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 154,
+  "titel": "كتاب النكاح",
+  "video_id": "-HccD5-gmaQ",
+  "dauer_s": 1776,
+  "datei": "vortraege/154-vortrag.md",
+  "rohdaten": "rohdaten/154-vortrag.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 155,
+  "titel": "كتاب النكاح",
+  "video_id": "N3QvSD_PB4g",
+  "dauer_s": 3146,
+  "datei": "vortraege/155-vortrag.md",
+  "rohdaten": "rohdaten/155-vortrag.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 156,
+  "titel": "كتاب النكاح",
+  "video_id": "8rVZUqxIbIw",
+  "dauer_s": 3039,
+  "datei": "vortraege/156-vortrag.md",
+  "rohdaten": "rohdaten/156-vortrag.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 157,
+  "titel": "كتاب النكاح",
+  "video_id": "lrasM51a4iY",
+  "dauer_s": 2085,
+  "datei": "vortraege/157-vortrag.md",
+  "rohdaten": "rohdaten/157-vortrag.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 158,
+  "titel": "كتاب النكاح",
+  "video_id": "MKylrjRaf8U",
+  "dauer_s": 2287,
+  "datei": "vortraege/158-vortrag.md",
+  "rohdaten": "rohdaten/158-vortrag.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 159,
+  "titel": "كتاب النكاح",
+  "video_id": "yPAUr28L0fI",
+  "dauer_s": 2946,
+  "datei": "vortraege/159-vortrag.md",
+  "rohdaten": "rohdaten/159-vortrag.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 160,
+  "titel": "165- كتاب الطلاق",
+  "video_id": "t9JV5yWU2nA",
+  "dauer_s": 2037,
+  "datei": "vortraege/160-165.md",
+  "rohdaten": "rohdaten/160-165.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 161,
+  "titel": "165- كتاب الطلاق",
+  "video_id": "BT25UawTdvM",
+  "dauer_s": 910,
+  "datei": "vortraege/161-165.md",
+  "rohdaten": "rohdaten/161-165.json",
+  "sammeldatei": "lesen/161-176.md"
+ },
+ {
+  "playlist_nr": 162,
+  "titel": "166- كتاب الطلاق",
+  "video_id": "VYdZOAYfafY",
+  "dauer_s": 600,
+  "datei": "vortraege/162-166.md",
+  "rohdaten": "rohdaten/162-166.json",
+  "sammeldatei": "lesen/161-176.md"
+ },
+ {
+  "playlist_nr": 163,
+  "titel": "166- كتاب الطلاق",
+  "video_id": "t2la-CCl1RQ",
+  "dauer_s": 617,
+  "datei": "vortraege/163-166.md",
+  "rohdaten": "rohdaten/163-166.json",
+  "sammeldatei": "lesen/161-176.md"
+ },
+ {
+  "playlist_nr": 164,
+  "titel": "كتاب النكاح",
+  "video_id": "2EFXtaDABnI",
+  "dauer_s": 2372,
+  "datei": "vortraege/164-vortrag.md",
+  "rohdaten": "rohdaten/164-vortrag.json",
+  "sammeldatei": "lesen/161-176.md"
+ },
+ {
+  "playlist_nr": 165,
+  "titel": "كتاب النكاح",
+  "video_id": "uium3NC5cqg",
+  "dauer_s": 2511,
+  "datei": "vortraege/165-vortrag.md",
+  "rohdaten": "rohdaten/165-vortrag.json",
+  "sammeldatei": "lesen/161-176.md"
+ },
+ {
+  "playlist_nr": 166,
+  "titel": "باب طلاق المريض (1)",
+  "video_id": "dYm4ZzYa1VI",
+  "dauer_s": 458,
+  "datei": "vortraege/166-1.md",
+  "rohdaten": "rohdaten/166-1.json",
+  "sammeldatei": "lesen/161-176.md"
+ },
+ {
+  "playlist_nr": 167,
+  "titel": "باب طلاق المريض (2)",
+  "video_id": "b4nWqXht7W0",
+  "dauer_s": 1433,
+  "datei": "vortraege/167-2.md",
+  "rohdaten": "rohdaten/167-2.json",
+  "sammeldatei": "lesen/161-176.md"
+ },
+ {
+  "playlist_nr": 168,
+  "titel": "كتاب الطلاق",
+  "video_id": "QSKpBg80DrM",
+  "dauer_s": 2073,
+  "datei": "vortraege/168-vortrag.md",
+  "rohdaten": "rohdaten/168-vortrag.json",
+  "sammeldatei": "lesen/161-176.md"
+ },
+ {
+  "playlist_nr": 169,
+  "titel": "كتاب النكاح",
+  "video_id": "mdlX9yFBB0U",
+  "dauer_s": 2708,
+  "datei": "vortraege/169-vortrag.md",
+  "rohdaten": "rohdaten/169-vortrag.json",
+  "sammeldatei": "lesen/161-176.md"
+ },
+ {
+  "playlist_nr": 170,
+  "titel": "باب الرجعة",
+  "video_id": "QgXWlBOM8QA",
+  "dauer_s": 2223,
+  "datei": "vortraege/170-vortrag.md",
+  "rohdaten": "rohdaten/170-vortrag.json",
+  "sammeldatei": "lesen/161-176.md"
+ },
+ {
+  "playlist_nr": 171,
+  "titel": "باب الرجعة (3)",
+  "video_id": "7H8JC7-lfQc",
+  "dauer_s": 2348,
+  "datei": "vortraege/171-3.md",
+  "rohdaten": "rohdaten/171-3.json",
+  "sammeldatei": "lesen/161-176.md"
+ },
+ {
+  "playlist_nr": 172,
+  "titel": "فصل بما تحل به المطلقة",
+  "video_id": "AEE2IqyGueA",
+  "dauer_s": 2483,
+  "datei": "vortraege/172-vortrag.md",
+  "rohdaten": "rohdaten/172-vortrag.json",
+  "sammeldatei": "lesen/161-176.md"
+ },
+ {
+  "playlist_nr": 173,
+  "titel": "باب أحكام الإلاء",
+  "video_id": "JU0oWEMJBYc",
+  "dauer_s": 2194,
+  "datei": "vortraege/173-vortrag.md",
+  "rohdaten": "rohdaten/173-vortrag.json",
+  "sammeldatei": "lesen/161-176.md"
+ },
+ {
+  "playlist_nr": 174,
+  "titel": "باب أحكام الإلاء (2)",
+  "video_id": "WtxWy9HV6Fw",
+  "dauer_s": 2616,
+  "datei": "vortraege/174-2.md",
+  "rohdaten": "rohdaten/174-2.json",
+  "sammeldatei": "lesen/161-176.md"
+ },
+ {
+  "playlist_nr": 175,
+  "titel": "كتاب النكاح",
+  "video_id": "VAwIJHJ6b2Q",
+  "dauer_s": 3456,
+  "datei": "vortraege/175-vortrag.md",
+  "rohdaten": "rohdaten/175-vortrag.json",
+  "sammeldatei": "lesen/161-176.md"
+ },
+ {
+  "playlist_nr": 176,
+  "titel": "كتاب النكاح",
+  "video_id": "DfUJYYqd-DQ",
+  "dauer_s": 2958,
+  "datei": "vortraege/176-vortrag.md",
+  "rohdaten": "rohdaten/176-vortrag.json",
+  "sammeldatei": "lesen/161-176.md"
+ }
+]
